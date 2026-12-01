@@ -11,7 +11,7 @@
  * Requirements:
  *   - Board package: "Silicon Labs" (add Seeed/SiLabs board URL), board: "Seeed Studio XIAO MG24 (Sense)"
  *   - Library: "Seeed Arduino LSM6DS3" (Library Manager)
- *   - Only the *Sense* variant has the IMU (LSM6DS3TR-C at I2C 0x6A).
+ *   - Only *Sense* variant has the IMU (LSM6DS3TR-C at I2C 0x6A).
  */
 
 #include <LSM6DS3.h>
